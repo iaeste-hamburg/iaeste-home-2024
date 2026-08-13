@@ -21,6 +21,12 @@ export default function HTML(props) {
           content="width=device-width, initial-scale=1, shrink-to-fit=no"
         />
 
+        <script
+          src="https://analytics.ahrefs.com/analytics.js"
+          data-key="Lx083Su5H8PO6wNWB4Yw2w"
+          async
+        ></script>
+
         {props.headComponents}
       </head>
 
