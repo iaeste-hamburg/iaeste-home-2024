@@ -21,6 +21,9 @@ export default function HTML(props) {
           content="width=device-width, initial-scale=1, shrink-to-fit=no"
         />
 
+        {/* Ahrefs site verification meta (added per request) */}
+        <meta name="ahrefs-site-verification" content="502dfa34a121e7f053a2aa96829e8c8db1b3fb8154540f84ee2238aa3329ebb2" />
+
         <script
           src="https://analytics.ahrefs.com/analytics.js"
           data-key="Lx083Su5H8PO6wNWB4Yw2w"
